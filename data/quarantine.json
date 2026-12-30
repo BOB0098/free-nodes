@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-30 20:18",
- "total": 2089,
+ "updated": "2026-12-31 01:42",
+ "total": 2110,
  "by_reason": {
-  "不支持的协议类型": 366,
-  "凭据不是合法 UUID（vmess/vless 无法握手）": 60,
-  "明文代理（流量与凭据均可被链路上任何人读取）": 1593,
-  "非公网地址（回环/私有/保留网段）": 11,
-  "条目结构异常（不是对象或字段类型不对）": 59
+  "明文代理（流量与凭据均可被链路上任何人读取）": 1604,
+  "不支持的协议类型": 364,
+  "非公网地址（回环/私有/保留网段）": 21,
+  "凭据不是合法 UUID（vmess/vless 无法握手）": 57,
+  "条目结构异常（不是对象或字段类型不对）": 63,
+  "缺少地址或端口": 1
  },
  "sources": [
   {
@@ -19,18 +20,18 @@
   },
   {
    "src": "尔毛子·V2Ray",
-   "count": 218,
+   "count": 227,
    "by_reason": {
     "非公网地址（回环/私有/保留网段）": 10,
-    "明文代理（流量与凭据均可被链路上任何人读取）": 206,
-    "凭据不是合法 UUID（vmess/vless 无法握手）": 2
+    "凭据不是合法 UUID（vmess/vless 无法握手）": 2,
+    "明文代理（流量与凭据均可被链路上任何人读取）": 215
    }
   },
   {
    "src": "尔毛子·可连Clash",
-   "count": 205,
+   "count": 215,
    "by_reason": {
-    "明文代理（流量与凭据均可被链路上任何人读取）": 204,
+    "明文代理（流量与凭据均可被链路上任何人读取）": 214,
     "凭据不是合法 UUID（vmess/vless 无法握手）": 1
    }
   },
@@ -45,10 +46,10 @@
   },
   {
    "src": "daily_free_vpn",
-   "count": 113,
+   "count": 111,
    "by_reason": {
-    "不支持的协议类型": 7,
-    "明文代理（流量与凭据均可被链路上任何人读取）": 106
+    "不支持的协议类型": 6,
+    "明文代理（流量与凭据均可被链路上任何人读取）": 105
    }
   },
   {
@@ -61,36 +62,20 @@
   },
   {
    "src": "v2ray-configs",
-   "count": 54,
+   "count": 56,
    "by_reason": {
-    "条目结构异常（不是对象或字段类型不对）": 46,
-    "凭据不是合法 UUID（vmess/vless 无法握手）": 8
+    "条目结构异常（不是对象或字段类型不对）": 51,
+    "非公网地址（回环/私有/保留网段）": 1,
+    "凭据不是合法 UUID（vmess/vless 无法握手）": 4
    }
   },
   {
    "src": "anaer",
-   "count": 24,
+   "count": 38,
    "by_reason": {
     "不支持的协议类型": 1,
-    "凭据不是合法 UUID（vmess/vless 无法握手）": 22,
-    "非公网地址（回环/私有/保留网段）": 1
-   }
-  },
-  {
-   "src": "shaoyouvip",
-   "count": 16,
-   "by_reason": {
-    "不支持的协议类型": 1,
-    "凭据不是合法 UUID（vmess/vless 无法握手）": 2,
-    "明文代理（流量与凭据均可被链路上任何人读取）": 13
-   }
-  },
-  {
-   "src": "cxddgtb",
-   "count": 12,
-   "by_reason": {
-    "条目结构异常（不是对象或字段类型不对）": 4,
-    "凭据不是合法 UUID（vmess/vless 无法握手）": 8
+    "非公网地址（回环/私有/保留网段）": 10,
+    "凭据不是合法 UUID（vmess/vless 无法握手）": 27
    }
   },
   {
@@ -102,6 +87,14 @@
    }
   },
   {
+   "src": "cxddgtb",
+   "count": 10,
+   "by_reason": {
+    "条目结构异常（不是对象或字段类型不对）": 2,
+    "凭据不是合法 UUID（vmess/vless 无法握手）": 8
+   }
+  },
+  {
    "src": "LeilaoMi·verified",
    "count": 7,
    "by_reason": {
@@ -109,10 +102,17 @@
    }
   },
   {
-   "src": "Morpheus·lite",
-   "count": 5,
+   "src": "shaoyouvip",
+   "count": 6,
    "by_reason": {
-    "条目结构异常（不是对象或字段类型不对）": 5
+    "明文代理（流量与凭据均可被链路上任何人读取）": 6
+   }
+  },
+  {
+   "src": "Morpheus·lite",
+   "count": 6,
+   "by_reason": {
+    "条目结构异常（不是对象或字段类型不对）": 6
    }
   },
   {
@@ -120,13 +120,7 @@
    "count": 4,
    "by_reason": {
     "条目结构异常（不是对象或字段类型不对）": 2,
-    "凭据不是合法 UUID（vmess/vless 无法握手）": 2
-   }
-  },
-  {
-   "src": "FreeHarbor·verified",
-   "count": 1,
-   "by_reason": {
+    "缺少地址或端口": 1,
     "凭据不是合法 UUID（vmess/vless 无法握手）": 1
    }
   },
@@ -140,21 +134,21 @@
  ],
  "samples": [
   {
-   "kind": "clash",
-   "type": "hysteria",
-   "name": "🇺🇸US_3|1.3MB/s",
-   "server": "204.202.24.20",
-   "port": 35678,
-   "reason": "不支持的协议类型",
+   "kind": "node",
+   "type": "http",
+   "name": "🇺🇸US_1|1.4MB/s|R002-260618",
+   "server": "68.235.56.59",
+   "port": 443,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
    "src": "shaoyouvip"
   },
   {
    "kind": "node",
-   "type": "vless",
-   "name": "🇫🇮FI_1|1.6MB/s",
-   "server": "s.vnexjet.ir",
-   "port": 9443,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "type": "http",
+   "name": "🇩🇪DE_2|3.3MB/s",
+   "server": "172.64.69.89",
+   "port": 443,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
    "src": "shaoyouvip"
   },
   {
@@ -169,17 +163,17 @@
   {
    "kind": "node",
    "type": "http",
-   "name": "🇳🇱NL_3|4.2MB/s",
-   "server": "84.17.47.146",
-   "port": 9002,
+   "name": "🇹🇼TW_1|1.1MB/s",
+   "server": "twmoon1-cdn-route.couldflare-cdn.com",
+   "port": 1443,
    "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
    "src": "shaoyouvip"
   },
   {
    "kind": "node",
    "type": "http",
-   "name": "🇩🇪DE_4|2.3MB/s",
-   "server": "172.64.69.89",
+   "name": "🇯🇵JP_1|4.9MB/s",
+   "server": "18.182.134.122",
    "port": 443,
    "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
    "src": "shaoyouvip"
@@ -232,7 +226,7 @@
   {
    "kind": "clash",
    "type": "vmess",
-   "name": "其他 045",
+   "name": "其他 041",
    "server": "使用前记得更新订阅",
    "port": 0,
    "reason": "不支持的协议类型",
@@ -240,38 +234,38 @@
   },
   {
    "kind": "node",
-   "type": "vless",
-   "name": "俄罗斯 002",
-   "server": "176.97.210.2",
-   "port": 37589,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
-   "src": "anaer"
-  },
-  {
-   "kind": "node",
-   "type": "vless",
-   "name": "日本 004",
-   "server": "zmaoz.faculty.ucdavis.edu",
+   "type": "vmess",
+   "name": "其他 001",
+   "server": "127.0.0.53",
    "port": 80,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "reason": "非公网地址（回环/私有/保留网段）",
    "src": "anaer"
   },
   {
    "kind": "node",
-   "type": "vless",
-   "name": "其他 048",
-   "server": "2a01:4f8:1c1b:e1d0::1",
-   "port": 8888,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "type": "vmess",
+   "name": "其他 002",
+   "server": "127.0.0.53",
+   "port": 81,
+   "reason": "非公网地址（回环/私有/保留网段）",
    "src": "anaer"
   },
   {
    "kind": "node",
-   "type": "vless",
-   "name": "其他 049",
-   "server": "2a01:4f8:1c1a:dc2b::1",
-   "port": 8888,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "type": "vmess",
+   "name": "其他 003",
+   "server": "127.0.0.53",
+   "port": 82,
+   "reason": "非公网地址（回环/私有/保留网段）",
+   "src": "anaer"
+  },
+  {
+   "kind": "node",
+   "type": "vmess",
+   "name": "其他 004",
+   "server": "127.0.0.53",
+   "port": 83,
+   "reason": "非公网地址（回环/私有/保留网段）",
    "src": "anaer"
   },
   {
@@ -340,7 +334,7 @@
   {
    "kind": "node",
    "type": "vmess",
-   "name": "🕒 Last Update: 2026-12-30 - 14:20 (IR-🇮🇷",
+   "name": "🕒 Last Update: 2026-12-30 - 19:56 (IR-🇮🇷",
    "server": "time.ir",
    "port": 443,
    "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
@@ -366,57 +360,48 @@
   },
   {
    "kind": "node",
-   "type": "vless",
-   "name": "VLESS-10900ms-1171",
-   "server": "s.vnexjet.ir",
-   "port": 9443,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
-   "src": "FreeHarbor·verified"
+   "type": "http",
+   "name": "🇺🇸US_2|2.9MB/s|R002-260618",
+   "server": "68.235.56.59",
+   "port": 443,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
+   "src": "尔毛子·可连Clash"
   },
   {
-   "kind": "uri",
-   "type": "#profile-web-page-url: https",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "v2ray-configs"
+   "kind": "node",
+   "type": "http",
+   "name": "🇩🇪DE_4|3.2MB/s",
+   "server": "172.64.69.89",
+   "port": 443,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
+   "src": "尔毛子·可连Clash"
   },
   {
-   "kind": "uri",
-   "type": "#support-url: https",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "v2ray-configs"
+   "kind": "node",
+   "type": "http",
+   "name": "🇧🇪BE_1|1.7MB/s",
+   "server": "146.70.123.98",
+   "port": 443,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
+   "src": "尔毛子·可连Clash"
   },
   {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "v2ray-configs"
+   "kind": "node",
+   "type": "http",
+   "name": "NL_speednode_0058",
+   "server": "84.17.47.147",
+   "port": 9002,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
+   "src": "尔毛子·可连Clash"
   },
   {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "v2ray-configs"
-  },
-  {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "v2ray-configs"
+   "kind": "node",
+   "type": "http",
+   "name": "NL_speednode_0059",
+   "server": "84.17.47.146",
+   "port": 9002,
+   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
+   "src": "尔毛子·可连Clash"
   },
   {
    "kind": "clash",
@@ -483,21 +468,111 @@
   },
   {
    "kind": "node",
-   "type": "vless",
-   "name": "v2go | 🇫🇮 FI | VLESS | 1278",
-   "server": "s.vnexjet.ir",
-   "port": 9443,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "type": "ss",
+   "name": "v2go | 🇳🇱 NL | SS | 890",
+   "server": "",
+   "port": 0,
+   "reason": "缺少地址或端口",
    "src": "v2go"
   },
   {
    "kind": "node",
    "type": "vless",
-   "name": "v2go | 🇫🇷 FR | VLESS | 1311",
-   "server": "155.212.240.131",
+   "name": "v2go | 🇫🇷 FR | VLESS | 920",
+   "server": "192.144.19.51",
    "port": 2083,
    "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
    "src": "v2go"
+  },
+  {
+   "kind": "uri",
+   "type": "#profile-web-page-url: https",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "v2ray-configs"
+  },
+  {
+   "kind": "uri",
+   "type": "#support-url: https",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "v2ray-configs"
+  },
+  {
+   "kind": "uri",
+   "type": "ssr",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "v2ray-configs"
+  },
+  {
+   "kind": "uri",
+   "type": "ssr",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "v2ray-configs"
+  },
+  {
+   "kind": "uri",
+   "type": "ssr",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "v2ray-configs"
+  },
+  {
+   "kind": "uri",
+   "type": "ssr",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "cxddgtb"
+  },
+  {
+   "kind": "uri",
+   "type": "ssr",
+   "name": "",
+   "server": "",
+   "port": 0,
+   "reason": "条目结构异常（不是对象或字段类型不对）",
+   "src": "cxddgtb"
+  },
+  {
+   "kind": "node",
+   "type": "vless",
+   "name": "🇺🇸 美国 | vless | 185",
+   "server": "69.46.46.71",
+   "port": 443,
+   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "src": "cxddgtb"
+  },
+  {
+   "kind": "node",
+   "type": "vless",
+   "name": "🇺🇸 美国 | vless | 607",
+   "server": "192.0.54.181",
+   "port": 443,
+   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "src": "cxddgtb"
+  },
+  {
+   "kind": "node",
+   "type": "vmess",
+   "name": "🇺🇸 美国 | vmess | 2257",
+   "server": "173.249.198.111",
+   "port": 443,
+   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
+   "src": "cxddgtb"
   },
   {
    "kind": "uri",
@@ -545,51 +620,6 @@
    "src": "Morpheus·lite"
   },
   {
-   "kind": "node",
-   "type": "http",
-   "name": "🇺🇸US_7|2.6MB/s|R002-260618",
-   "server": "68.235.56.59",
-   "port": 443,
-   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
-   "src": "尔毛子·可连Clash"
-  },
-  {
-   "kind": "node",
-   "type": "http",
-   "name": "🇩🇪DE_3|3.9MB/s",
-   "server": "172.64.69.89",
-   "port": 443,
-   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
-   "src": "尔毛子·可连Clash"
-  },
-  {
-   "kind": "node",
-   "type": "http",
-   "name": "RO_speednode_0076",
-   "server": "193.176.84.26",
-   "port": 9002,
-   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
-   "src": "尔毛子·可连Clash"
-  },
-  {
-   "kind": "node",
-   "type": "http",
-   "name": "🇧🇪BE_1|1.7MB/s",
-   "server": "146.70.123.98",
-   "port": 443,
-   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
-   "src": "尔毛子·可连Clash"
-  },
-  {
-   "kind": "node",
-   "type": "http",
-   "name": "NL_speednode_0053",
-   "server": "84.17.47.148",
-   "port": 9002,
-   "reason": "明文代理（流量与凭据均可被链路上任何人读取）",
-   "src": "尔毛子·可连Clash"
-  },
-  {
    "kind": "uri",
    "type": "#support-url: https",
    "name": "",
@@ -599,49 +629,49 @@
    "src": "Andrejewild"
   },
   {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "cxddgtb"
+   "kind": "singbox",
+   "type": "socks",
+   "name": "🇲🇽MX_1|831KB/s|K001-260618",
+   "server": "72.57.228.87",
+   "port": 62000,
+   "reason": "不支持的协议类型",
+   "src": "daily_free_vpn"
   },
   {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "cxddgtb"
+   "kind": "singbox",
+   "type": "socks",
+   "name": "🇲🇽MX_27|836KB/s|K001-260618",
+   "server": "72.57.228.30",
+   "port": 62000,
+   "reason": "不支持的协议类型",
+   "src": "daily_free_vpn"
   },
   {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "cxddgtb"
+   "kind": "singbox",
+   "type": "hysteria",
+   "name": "🇺🇸US_2638|518KB/s|R002-260618",
+   "server": "204.202.24.22",
+   "port": 35678,
+   "reason": "不支持的协议类型",
+   "src": "daily_free_vpn"
   },
   {
-   "kind": "uri",
-   "type": "ssr",
-   "name": "",
-   "server": "",
-   "port": 0,
-   "reason": "条目结构异常（不是对象或字段类型不对）",
-   "src": "cxddgtb"
+   "kind": "singbox",
+   "type": "hysteria",
+   "name": "🇺🇸US_2654|524KB/s|R002-260618",
+   "server": "204.202.24.20",
+   "port": 35678,
+   "reason": "不支持的协议类型",
+   "src": "daily_free_vpn"
   },
   {
-   "kind": "node",
-   "type": "vless",
-   "name": "🇺🇸 美国 | vless | 261",
-   "server": "69.46.46.71",
-   "port": 443,
-   "reason": "凭据不是合法 UUID（vmess/vless 无法握手）",
-   "src": "cxddgtb"
+   "kind": "singbox",
+   "type": "socks",
+   "name": "🇯🇵JP_110|523KB/s|B006-260618",
+   "server": "103.248.150.50",
+   "port": 42000,
+   "reason": "不支持的协议类型",
+   "src": "daily_free_vpn"
   },
   {
    "kind": "singbox",
@@ -687,51 +717,6 @@
    "port": 62000,
    "reason": "不支持的协议类型",
    "src": "Ruk1ng001"
-  },
-  {
-   "kind": "singbox",
-   "type": "socks",
-   "name": "🇲🇽MX_1|821KB/s|K001-260618",
-   "server": "72.57.228.87",
-   "port": 62000,
-   "reason": "不支持的协议类型",
-   "src": "daily_free_vpn"
-  },
-  {
-   "kind": "singbox",
-   "type": "socks",
-   "name": "🇺🇸US_67|1.8MB/s|K001-260618",
-   "server": "23.230.200.136",
-   "port": 62000,
-   "reason": "不支持的协议类型",
-   "src": "daily_free_vpn"
-  },
-  {
-   "kind": "singbox",
-   "type": "socks",
-   "name": "🇺🇸US_974|659KB/s|B007-260618",
-   "server": "216.132.114.27",
-   "port": 62000,
-   "reason": "不支持的协议类型",
-   "src": "daily_free_vpn"
-  },
-  {
-   "kind": "singbox",
-   "type": "socks",
-   "name": "🇲🇽MX_27|821KB/s|K001-260618",
-   "server": "72.57.228.30",
-   "port": 62000,
-   "reason": "不支持的协议类型",
-   "src": "daily_free_vpn"
-  },
-  {
-   "kind": "singbox",
-   "type": "hysteria",
-   "name": "🇺🇸US_2451|521KB/s|R002-260618",
-   "server": "204.202.24.21",
-   "port": 35678,
-   "reason": "不支持的协议类型",
-   "src": "daily_free_vpn"
   },
   {
    "kind": "singbox",
